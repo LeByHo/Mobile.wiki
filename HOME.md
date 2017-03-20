@@ -1,4 +1,4 @@
-# **Waiting Room**
+# **콕**
 
 ***
 ## **Member information**
@@ -28,4 +28,6 @@
 * Han JeongHo : Map api
 * Lee ByoungHo : Calendar, Alarm system
 
-## 
+## **TimeTable**
+
+![](https://cloud.githubusercontent.com/assets/22839661/24094478/36b2ee0e-0d9c-11e7-9648-07dc7a29e6f5.PNG)
