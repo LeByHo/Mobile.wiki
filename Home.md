@@ -1,0 +1,19 @@
+# **Waiting Room**
+
+***
+
+## **Sample**
+![](https://cloud.githubusercontent.com/assets/22839661/20925102/1a3fc4c2-bbf8-11e6-8be8-f8a45c8c0e15.png)
+
+## **Technology**
+* Thread
+* Jdbc
+* Socket Programming - Waiting room chat service
+
+## **How to Make?**
+* Get avatar and name of client from Data Base
+* Offer chatting service for all users by multi-thread socket programming
+
+## **How to Change button that create room?**
+* Use Thread that confirm the Clinet number in Data Base each room 
+
