@@ -1,19 +1,31 @@
 # **Waiting Room**
 
 ***
+## **Member information**
+* Kwon BaeSik :  kbs910423@naver.com
+* Han JeongHo :  hanwjdgh@naver.com
+* Lee ByoungHo : dlqudgh0731@naver.com
 
-## **Sample**
-![](https://cloud.githubusercontent.com/assets/22839661/20925102/1a3fc4c2-bbf8-11e6-8be8-f8a45c8c0e15.png)
+## **Brief description**
+* Provide a same distance appointed place for user
+* Can make a schedule for appointment
+* Provide a alarm system
 
-## **Technology**
-* Thread
-* Jdbc
-* Socket Programming - Waiting room chat service
+## **Target**
+* Main Target : College student
 
-## **How to Make?**
-* Get avatar and name of client from Data Base
-* Offer chatting service for all users by multi-thread socket programming
+## **Content**
+* Recommend appointed place(Subway station) that center point to same group user
+* Click the Subway station, Provide a near cafe or resturant to use a map api
+* Can make a schedule in calendar api
+* Provide a alarm system
 
-## **How to Change button that create room?**
-* Use Thread that confirm the Clinet number in Data Base each room 
+## **Key features** 
+* Combine recommend appointed place and make a schedule in calendar in one app
 
+## **Rule of each member**
+* Kwon BaeSik : Design 
+* Han JeongHo : Map api
+* Lee ByoungHo : Calendar, Alarm system
+
+## 
